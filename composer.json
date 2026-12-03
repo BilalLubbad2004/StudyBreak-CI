@@ -1,6 +1,6 @@
 {
   "$schema": "https://getcomposer.org/schema.json",
-  "name": "student/study-break",
+  "name": "laravel/laravel",
   "type": "project",
   "description": "A study break planner for the CI lab",
   "keywords": [
@@ -51,3 +51,4 @@
   "minimum-stability": "stable",
   "prefer-stable": true
 }
+
