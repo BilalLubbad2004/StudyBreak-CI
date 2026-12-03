@@ -38,7 +38,9 @@ final class PlannerTest extends TestCase
     {
         $app = require __DIR__.'/../bootstrap/app.php';
         $response = $app->make(Kernel::class)->handle(Request::create($url));
+        \Illuminate\Foundation\Bootstrap\HandleExceptions::flushState($this);
         self::assertSame($status, $response->getStatusCode());
         self::assertSame($expected, json_decode($response->getContent(), true));
     }
 }
+
