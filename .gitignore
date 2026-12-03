@@ -1,0 +1,6 @@
+/vendor/
+/.env
+/.phpunit.cache/
+/coverage.xml
+/bootstrap/cache/*.php
+/storage/logs/*.log
