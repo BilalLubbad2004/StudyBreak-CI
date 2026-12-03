@@ -43,4 +43,3 @@ final class PlannerTest extends TestCase
         self::assertSame($expected, json_decode($response->getContent(), true));
     }
 }
-
